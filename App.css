@@ -1,0 +1,88 @@
+:root {
+  --primary: #4F46E5;
+  --primary-hover: #3730A3;
+  --secondary: #DB2777;
+  --bg: #EEF2FF;
+  --card: #FFFFFF;
+  --text: #111827;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* CONTAINER */
+.container,
+.home-container,
+.giris-container,
+.kullanici-container,
+
+.container-2 {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background: var(--card);
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+.admin-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 60px;
+  background: var(--card);
+  border-radius: 14px;
+  
+}
+/* BUTTON (ANA) */
+.btn,
+a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 18px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* HOVER EFFECT */
+.btn:hover,
+a:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 18px rgba(79,70,229,0.35);
+}
+
+/* SECONDARY BUTTON */
+.btn-secondary {
+  background: var(--secondary);
+}
+
+.btn-secondary:hover {
+  background: #be185d;
+  box-shadow: 0 8px 18px rgba(219,39,119,0.35);
+}
+
+/* INPUT */
+input,
+select {
+  width: 100%;
+  padding: 11px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(79,70,229,0.2);
+}
